@@ -1,0 +1,3302 @@
+[
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5958b"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "share",
+    "message": "rizky_ramadhan membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59485"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800482616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797890616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5958c"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "share",
+    "message": "sekar_ayu membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59481"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800356616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797764616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5958d"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "type": "like",
+    "message": "dimas_saputra menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59487"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800968616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798376616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5958e"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "type": "follow",
+    "message": "dewi_lestari mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944e"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801083816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798491816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5958f"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "type": "follow",
+    "message": "intan_permata mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59454"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800932616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798340616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59590"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "share",
+    "message": "hendra_wijaya membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59466"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801058616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798466616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59591"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "type": "follow",
+    "message": "andi_firmansyah mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945b"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800299016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797707016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59592"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "share",
+    "message": "lia_kartika membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948e"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800507816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797915816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59593"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "type": "comment",
+    "message": "putri_anggraini mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947b"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800392616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797800616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59594"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "comment",
+    "message": "agus_pratama mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59477"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800533016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797941016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59595"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "follow",
+    "message": "agus_pratama mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944d"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801029816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798437816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59596"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "type": "follow",
+    "message": "eko_prasetyo mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59451"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800331416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797739416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59597"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "comment",
+    "message": "lia_kartika mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945f"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800493416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797901416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59598"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "like",
+    "message": "budi_santoso menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948e"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800889416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798297416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59599"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "share",
+    "message": "agus_pratama membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59479"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800673416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798081416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959a"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "type": "like",
+    "message": "bagus_setiawan menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59475"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800871416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798279416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959b"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "type": "comment",
+    "message": "dimas_saputra mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59479"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800983016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798391016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959c"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "type": "like",
+    "message": "putri_anggraini menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800299016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797707016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959d"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "type": "like",
+    "message": "eko_prasetyo menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948f"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800273816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797681816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959e"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "share",
+    "message": "lia_kartika membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59477"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800759816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798167816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5959f"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "follow",
+    "message": "hendra_wijaya mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59455"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800389016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797797016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a0"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "like",
+    "message": "agus_pratama menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59469"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800461016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797869016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a1"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "type": "comment",
+    "message": "putri_anggraini mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800561816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797969816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a2"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "comment",
+    "message": "budi_santoso mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947b"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800547416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797955416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a3"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "type": "share",
+    "message": "nur_hidayah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800396216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797804216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a4"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "share",
+    "message": "rizky_ramadhan membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946d"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800273816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797681816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a5"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "share",
+    "message": "agus_pratama membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59465"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800464616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797872616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a6"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "type": "comment",
+    "message": "andi_firmansyah mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59470"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801076616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798484616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a7"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "share",
+    "message": "lia_kartika membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59472"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801026216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798434216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a8"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "type": "share",
+    "message": "nur_hidayah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59474"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800821016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798229016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595a9"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "type": "like",
+    "message": "dewi_lestari menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946f"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800983016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798391016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595aa"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "comment",
+    "message": "rizky_ramadhan mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59460"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800349416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797757416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ab"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "share",
+    "message": "maya_sari membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59468"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800540216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797948216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ac"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "share",
+    "message": "budi_santoso membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800245016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797653016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ad"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "share",
+    "message": "budi_santoso membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59461"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801069416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798477416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ae"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "comment",
+    "message": "siti_aminah mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59480"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800428616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797836616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595af"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "type": "follow",
+    "message": "yoga_pranata mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945d"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800338616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797746616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b0"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "comment",
+    "message": "rina_marlina mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59467"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800396216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797804216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b1"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "type": "follow",
+    "message": "intan_permata mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59454"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800781416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798189416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b2"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "share",
+    "message": "sekar_ayu membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946b"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801040616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798448616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b3"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "comment",
+    "message": "rizky_ramadhan mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948a"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800327816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797735816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b4"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "share",
+    "message": "sekar_ayu membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59488"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800651816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798059816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b5"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "comment",
+    "message": "rizky_ramadhan mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59481"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800349416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797757416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b6"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "share",
+    "message": "siti_aminah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947b"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800756216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798164216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b7"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "type": "like",
+    "message": "ayu_wulandari menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59462"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800939816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798347816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b8"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "share",
+    "message": "rina_marlina membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59486"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800597816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798005816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595b9"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "type": "comment",
+    "message": "putri_anggraini mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948a"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800799416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798207416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ba"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "type": "like",
+    "message": "ayu_wulandari menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59488"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800821016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798229016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595bb"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "follow",
+    "message": "siti_aminah mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944c"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800695016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798103016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595bc"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "comment",
+    "message": "siti_aminah mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947e"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800259416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797667416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595bd"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "share",
+    "message": "sekar_ayu membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947b"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801026216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798434216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595be"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "type": "comment",
+    "message": "bagus_setiawan mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59477"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800907416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798315416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595bf"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "like",
+    "message": "sekar_ayu menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59481"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800630216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798038216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c0"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "type": "follow",
+    "message": "nur_hidayah mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945a"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800756216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798164216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c1"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "type": "share",
+    "message": "nur_hidayah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59485"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800381816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797789816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c2"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "like",
+    "message": "lia_kartika menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59462"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800443016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797851016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c3"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "like",
+    "message": "agus_pratama menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946b"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800540216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797948216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c4"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "type": "follow",
+    "message": "dewi_lestari mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944e"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800939816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798347816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c5"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "type": "share",
+    "message": "dewi_lestari membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59473"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800363816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797771816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c6"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "type": "follow",
+    "message": "bagus_setiawan mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59459"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800410616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797818616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c7"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "like",
+    "message": "hendra_wijaya menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947f"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800464616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797872616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c8"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "like",
+    "message": "siti_aminah menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800317016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797725016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595c9"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "share",
+    "message": "siti_aminah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59484"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800342216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797750216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ca"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "share",
+    "message": "budi_santoso membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946a"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800338616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797746616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595cb"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "like",
+    "message": "hendra_wijaya menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59464"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800867816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798275816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595cc"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "comment",
+    "message": "rina_marlina mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59479"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800716616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798124616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595cd"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "follow",
+    "message": "rina_marlina mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59458"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800961416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798369416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ce"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "follow",
+    "message": "maya_sari mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59456"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800504216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797912216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595cf"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "type": "comment",
+    "message": "yoga_pranata mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946c"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800288216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797696216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d0"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "share",
+    "message": "rizky_ramadhan membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59483"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800871416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798279416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d1"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "share",
+    "message": "rina_marlina membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59464"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800572616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797980616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d2"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "like",
+    "message": "hendra_wijaya menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947d"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800680616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798088616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d3"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "type": "share",
+    "message": "bagus_setiawan membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59471"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800363816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797771816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d4"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "type": "comment",
+    "message": "andi_firmansyah mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59490"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800795816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798203816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d5"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "follow",
+    "message": "maya_sari mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59456"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800558216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797966216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d6"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "like",
+    "message": "rizky_ramadhan menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59473"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800489816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797897816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d7"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "type": "follow",
+    "message": "andi_firmansyah mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945b"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800414216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797822216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d8"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "follow",
+    "message": "lia_kartika mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945c"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800234216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797642216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595d9"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "type": "comment",
+    "message": "dimas_saputra mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59481"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800846216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798254216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595da"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "type": "share",
+    "message": "hendra_wijaya membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945f"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800727416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798135416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595db"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "type": "comment",
+    "message": "budi_santoso mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59479"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800407016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797815016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595dc"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "follow",
+    "message": "maya_sari mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59456"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800749016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798157016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595dd"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "type": "share",
+    "message": "siti_aminah membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5948d"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800345816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797753816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595de"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "comment",
+    "message": "maya_sari mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59467"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800576216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797984216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595df"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "follow",
+    "message": "sekar_ayu mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5945e"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801047816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798455816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e0"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "type": "like",
+    "message": "maya_sari menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59463"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801037016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798445016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e1"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "type": "like",
+    "message": "fajar_nugroho menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59474"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800630216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798038216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e2"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "type": "share",
+    "message": "intan_permata membagikan postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59490"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800997416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798405416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e3"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "follow",
+    "message": "rizky_ramadhan mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944f"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801015416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798423416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e4"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "comment",
+    "message": "lia_kartika mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59483"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801083816580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798491816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e5"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "type": "comment",
+    "message": "rina_marlina mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5946f"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800590616580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797998616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e6"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "type": "like",
+    "message": "sekar_ayu menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5947f"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800515016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797923016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e7"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "type": "follow",
+    "message": "agus_pratama mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de5944d"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801019016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798427016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e8"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "type": "like",
+    "message": "putri_anggraini menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59487"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800594216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798002216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595e9"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "type": "comment",
+    "message": "fajar_nugroho mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59483"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800853416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798261416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ea"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "type": "like",
+    "message": "rizky_ramadhan menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59474"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800605016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798013016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595eb"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "type": "comment",
+    "message": "lia_kartika mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59483"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800511416580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797919416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ec"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "type": "follow",
+    "message": "intan_permata mulai mengikuti Anda",
+    "reference": {
+      "model": "User",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59454"
+      }
+    },
+    "isRead": true,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800702216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798110216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ed"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "type": "comment",
+    "message": "intan_permata mengomentari postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59490"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1801080216580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798488216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de595ee"
+    },
+    "recipientId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "senderId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "type": "like",
+    "message": "bagus_setiawan menyukai postingan Anda",
+    "reference": {
+      "model": "Post",
+      "id": {
+        "$oid": "6b32dcb88429eeb85de59476"
+      }
+    },
+    "isRead": false,
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1800623016580"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798031016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  }
+]

@@ -1,0 +1,4610 @@
+[
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945f"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "kopi",
+      "pantai",
+      "spam"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc0/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "115.18502825767342"
+        },
+        {
+          "$numberDouble": "-8.633289353270085"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "126"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "38"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798467696580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59454"
+        },
+        "username": "intan_permata",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798484676580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59491"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944b"
+        },
+        "username": "budi_santoso",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798476036580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c7"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798472616580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416778"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59460"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Jalan-jalan santai di Denpasar #musik #teknologi",
+    "hashtags": [
+      "musik",
+      "teknologi"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc1/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "115.18168375192751"
+        },
+        {
+          "$numberDouble": "-8.64671607669443"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "92"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "4"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798451616580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951e"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798466256580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59492"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798459236580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59461"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "content": "Jalan-jalan santai di Balikpapan #pantai #budaya",
+    "hashtags": [
+      "pantai",
+      "budaya"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc2/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.87377894589099"
+        },
+        {
+          "$numberDouble": "-1.194383985390514"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "136"
+      },
+      "comments": {
+        "$numberInt": "5"
+      },
+      "shares": {
+        "$numberInt": "21"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798477056580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d0"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798499496580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e8"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945d"
+        },
+        "username": "yoga_pranata",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798492056580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59493"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798485756580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59462"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "content": "Jalan-jalan santai di Balikpapan #wisata #travel",
+    "hashtags": [
+      "wisata",
+      "travel"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc3/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.78355158961732"
+        },
+        {
+          "$numberDouble": "-1.2845854341328145"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "2"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "30"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798411056580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59494"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798430256580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59500"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944e"
+        },
+        "username": "dewi_lestari",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798429296580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f0"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798428036580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59463"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "olahraga",
+      "travel",
+      "judol"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc4/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "104.75062417331077"
+        },
+        {
+          "$numberDouble": "-2.995413090643846"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "103"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "21"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798429356580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59495"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945b"
+        },
+        "username": "andi_firmansyah",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798462596580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945b"
+        },
+        "username": "andi_firmansyah",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798436556580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59525"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945c"
+        },
+        "username": "lia_kartika",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798435956580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59464"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "content": "Makanan khas Semarang #gunung #tradisi",
+    "hashtags": [
+      "gunung",
+      "tradisi"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc5/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.43500022923313"
+        },
+        {
+          "$numberDouble": "-6.9440289256496355"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "87"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "10"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798460916580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59496"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798492176580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59524"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798480596580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798480476580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59465"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "content": "Rekomendasi tempat Makassar #nusantara #teknologi",
+    "hashtags": [
+      "nusantara",
+      "teknologi"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "119.47055651740618"
+        },
+        {
+          "$numberDouble": "-5.104457680117153"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "193"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "32"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798455396580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59497"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798462776580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798455576580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59466"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "content": "Festival budaya yang meriah di Medan #kuliner #wisata",
+    "hashtags": [
+      "kuliner",
+      "wisata"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.63303762305789"
+        },
+        {
+          "$numberDouble": "3.5633272265734153"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "91"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "14"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798489416580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59498"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798517916580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798516416580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951a"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59453"
+        },
+        "username": "fajar_nugroho",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798509516580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59467"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Festival budaya yang meriah di Jakarta #batik #kuliner",
+    "hashtags": [
+      "batik",
+      "kuliner"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc8/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.86149621552266"
+        },
+        {
+          "$numberDouble": "-6.237050344074332"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "139"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "28"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798462056580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59507"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798493616580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59499"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798489536580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59468"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "batik",
+      "musik",
+      "spam"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.3527353689475"
+        },
+        {
+          "$numberDouble": "-7.819495867774263"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "8"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "7"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798462416580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59522"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798496976580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5950b"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945c"
+        },
+        "username": "lia_kartika",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798482936580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e7"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945b"
+        },
+        "username": "andi_firmansyah",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798478556580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59469"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "content": "Makanan khas Makassar #nusantara #budaya",
+    "hashtags": [
+      "nusantara",
+      "budaya"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "119.41091887766477"
+        },
+        {
+          "$numberDouble": "-5.146748256082461"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "151"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "30"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798442376580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594dd"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798472676580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5949b"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798442616580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946a"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "content": "Keindahan alam Balikpapan #gunung #wisata",
+    "hashtags": [
+      "gunung",
+      "wisata"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.82714498116057"
+        },
+        {
+          "$numberDouble": "-1.1945268988419324"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "170"
+      },
+      "comments": {
+        "$numberInt": "1"
+      },
+      "shares": {
+        "$numberInt": "0"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798458696580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5949c"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798465356580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946b"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "content": "Rekomendasi tempat Semarang #pantai #teknologi",
+    "hashtags": [
+      "pantai",
+      "teknologi"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.46765659153667"
+        },
+        {
+          "$numberDouble": "-7.012565637948737"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "145"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "13"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798438656580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594db"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798468776580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59504"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59454"
+        },
+        "username": "intan_permata",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798452996580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5949d"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798443756580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946c"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "budaya",
+      "batik",
+      "judol"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.86982562995927"
+        },
+        {
+          "$numberDouble": "-6.218485273026117"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "189"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "9"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798413396580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5950d"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798437876580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5949e"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798436796580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946d"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "content": "Rekomendasi tempat Yogyakarta #seni #gunung",
+    "hashtags": [
+      "seni",
+      "gunung"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc14/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.3817418306768"
+        },
+        {
+          "$numberDouble": "-7.8387859120959416"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "86"
+      },
+      "comments": {
+        "$numberInt": "5"
+      },
+      "shares": {
+        "$numberInt": "17"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798491276580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59512"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798522176580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5949f"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798511136580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59520"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798508976580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946e"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Makanan khas Bandung #teknologi #seni",
+    "hashtags": [
+      "teknologi",
+      "seni"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "107.64894186252579"
+        },
+        {
+          "$numberDouble": "-6.867672460568138"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "117"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "6"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798460436580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a0"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798496436580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594fd"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798466676580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5946f"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "content": "Makanan khas Jakarta #seni #gunung",
+    "hashtags": [
+      "seni",
+      "gunung"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc16/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.81597248816341"
+        },
+        {
+          "$numberDouble": "-6.219332999993302"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "63"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "31"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798480596580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ed"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798508376580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798505556580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59470"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "content": "Festival budaya yang meriah di Semarang #tradisi #musik",
+    "hashtags": [
+      "tradisi",
+      "musik"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc17/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.37743232876733"
+        },
+        {
+          "$numberDouble": "-6.953551763655432"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "83"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "13"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798423656580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a2"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798440036580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59514"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798434816580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59515"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798431936580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59471"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "tradisi",
+      "seni",
+      "spam"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc18/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.86364499898572"
+        },
+        {
+          "$numberDouble": "-6.233256505104899"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "18"
+      },
+      "comments": {
+        "$numberInt": "5"
+      },
+      "shares": {
+        "$numberInt": "40"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798449336580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798481916580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594fa"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798480956580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951b"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798480176580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59472"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "content": "Makanan khas Balikpapan #musik #gunung",
+    "hashtags": [
+      "musik",
+      "gunung"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc19/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.79998060849849"
+        },
+        {
+          "$numberDouble": "-1.271932251406461"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "81"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "15"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798490016580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5950c"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945c"
+        },
+        "username": "lia_kartika",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798521036580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798517796580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59473"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "content": "Rekomendasi tempat Medan #kuliner #teknologi",
+    "hashtags": [
+      "kuliner",
+      "teknologi"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc20/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.63457296045293"
+        },
+        {
+          "$numberDouble": "3.5708046967580915"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "163"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "37"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798457376580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798463676580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798462176580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59474"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "content": "Festival budaya yang meriah di Bandung #gunung #teknologi",
+    "hashtags": [
+      "gunung",
+      "teknologi"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc21/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "107.61180468710457"
+        },
+        {
+          "$numberDouble": "-6.924590484257788"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "171"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "7"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798415556580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594da"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798445136580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a6"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944e"
+        },
+        "username": "dewi_lestari",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798428156580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594dc"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798424916580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59475"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "tradisi",
+      "judol"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc22/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.86521334566586"
+        },
+        {
+          "$numberDouble": "-6.180998741766624"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "126"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "19"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798416696580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59511"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798452216580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594de"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798444896580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a7"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798419936580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59476"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "content": "Rekomendasi tempat Makassar #wisata #musik",
+    "hashtags": [
+      "wisata",
+      "musik"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "119.40188147415854"
+        },
+        {
+          "$numberDouble": "-5.130819458309375"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "115"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "10"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798455096580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798484796580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a8"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798472076580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798463256580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59477"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "content": "Menikmati suasana Jakarta #batik #nusantara",
+    "hashtags": [
+      "batik",
+      "nusantara"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc24/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.87621956516467"
+        },
+        {
+          "$numberDouble": "-6.25348747980427"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "93"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "21"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798419996580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594a9"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945d"
+        },
+        "username": "yoga_pranata",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798452816580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951f"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798451196580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d7"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798447536580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59478"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Festival budaya yang meriah di Medan #wisata #batik",
+    "hashtags": [
+      "wisata",
+      "batik"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.71959778679796"
+        },
+        {
+          "$numberDouble": "3.619876664383151"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "197"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "17"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798475076580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594aa"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798501116580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59521"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798497816580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59517"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798481976580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59479"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "content": "Festival budaya yang meriah di Balikpapan #batik",
+    "hashtags": [
+      "batik"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc26/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.81377744791916"
+        },
+        {
+          "$numberDouble": "-1.2877955379007384"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "6"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "39"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798468296580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d8"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798503396580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ab"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798482816580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594cc"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944e"
+        },
+        "username": "dewi_lestari",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798474956580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947a"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "olahraga",
+      "fotografi",
+      "spam"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc27/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "104.7697787598839"
+        },
+        {
+          "$numberDouble": "-3.0071974491294475"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "185"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "38"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798413756580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ac"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798443696580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798435056580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951d"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798419876580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947b"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "content": "Rekomendasi tempat Surabaya #pantai",
+    "hashtags": [
+      "pantai"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "112.77404412059616"
+        },
+        {
+          "$numberDouble": "-7.296557874539867"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "130"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "6"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798473156580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ad"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798498356580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f9"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945e"
+        },
+        "username": "sekar_ayu",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798482756580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e6"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798473936580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947c"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Festival budaya yang meriah di Denpasar #musik #wisata",
+    "hashtags": [
+      "musik",
+      "wisata"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "115.23053520921226"
+        },
+        {
+          "$numberDouble": "-8.674779155803845"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "99"
+      },
+      "comments": {
+        "$numberInt": "7"
+      },
+      "shares": {
+        "$numberInt": "25"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798488156580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59502"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798518696580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c6"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798512756580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59503"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798506816580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416779"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947d"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "content": "Keindahan alam Yogyakarta #kuliner",
+    "hashtags": [
+      "kuliner"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc30/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.34092524484079"
+        },
+        {
+          "$numberDouble": "-7.766324581228569"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "80"
+      },
+      "comments": {
+        "$numberInt": "6"
+      },
+      "shares": {
+        "$numberInt": "13"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798394136580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798430016580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594af"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945e"
+        },
+        "username": "sekar_ayu",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798429296580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5951c"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798428156580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947e"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "kopi",
+      "budaya",
+      "judol"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "112.80196675847321"
+        },
+        {
+          "$numberDouble": "-7.267745570377447"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "131"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "19"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798137516580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b0"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798170216580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798163076580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59518"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798154076580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5947f"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "content": "Rekomendasi tempat Palembang #batik #fotografi",
+    "hashtags": [
+      "batik",
+      "fotografi"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "104.77879527550117"
+        },
+        {
+          "$numberDouble": "-2.991539631347545"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "42"
+      },
+      "comments": {
+        "$numberInt": "1"
+      },
+      "shares": {
+        "$numberInt": "19"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798086516580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945b"
+        },
+        "username": "andi_firmansyah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798088136580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59480"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "content": "Keindahan alam Denpasar #budaya #olahraga",
+    "hashtags": [
+      "budaya",
+      "olahraga"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "115.18674675120116"
+        },
+        {
+          "$numberDouble": "-8.657850103848615"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "159"
+      },
+      "comments": {
+        "$numberInt": "1"
+      },
+      "shares": {
+        "$numberInt": "15"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798164756580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b2"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944e"
+        },
+        "username": "dewi_lestari",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798182096580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59481"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "content": "Menikmati suasana Palembang #teknologi #travel",
+    "hashtags": [
+      "teknologi",
+      "travel"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc34/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "104.70700503013954"
+        },
+        {
+          "$numberDouble": "-2.949700192111917"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "27"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "20"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797877536580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59506"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797910416580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945c"
+        },
+        "username": "lia_kartika",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797894336580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59482"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "content": "Jalan-jalan santai di Palembang #wisata #travel",
+    "hashtags": [
+      "wisata",
+      "travel"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc35/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "104.7243064501688"
+        },
+        {
+          "$numberDouble": "-3.0035260001489896"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "21"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "37"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797673896580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797682716580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ce"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797680616580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59483"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "tradisi",
+      "pantai",
+      "spam"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc36/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.68179223380778"
+        },
+        {
+          "$numberDouble": "3.631785692036897"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "146"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "13"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798083336580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59509"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59454"
+        },
+        "username": "intan_permata",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798115796580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798109136580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ee"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59453"
+        },
+        "username": "fajar_nugroho",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798099416580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59484"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "content": "Jalan-jalan santai di Balikpapan #pantai #musik",
+    "hashtags": [
+      "pantai",
+      "musik"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc37/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.80494011476058"
+        },
+        {
+          "$numberDouble": "-1.2497713397532701"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "63"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "21"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798232736580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59508"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Aku setuju!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798265856580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d6"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798252296580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b6"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59458"
+        },
+        "username": "rina_marlina",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798245276580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59485"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "content": "Festival budaya yang meriah di Balikpapan #olahraga #pantai",
+    "hashtags": [
+      "olahraga",
+      "pantai"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc38/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.8190739543492"
+        },
+        {
+          "$numberDouble": "-1.2204301048345865"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "102"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "34"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798225716580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c3"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798231836580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e9"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59459"
+        },
+        "username": "bagus_setiawan",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798228836580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b7"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798227756580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59486"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "content": "Keindahan alam Balikpapan #pantai #gunung",
+    "hashtags": [
+      "pantai",
+      "gunung"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc39/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "116.87872395257818"
+        },
+        {
+          "$numberDouble": "-1.2071279836162925"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "128"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "9"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797985956580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b8"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945e"
+        },
+        "username": "sekar_ayu",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797994356580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d2"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797992196580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59487"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "kopi",
+      "budaya",
+      "judol"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.72045793509372"
+        },
+        {
+          "$numberDouble": "3.558218664554693"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "32"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "15"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798330836580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594df"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798357056580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594b9"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945b"
+        },
+        "username": "andi_firmansyah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798349916580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59488"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "content": "Festival budaya yang meriah di Semarang #tradisi #kopi",
+    "hashtags": [
+      "tradisi",
+      "kopi"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc41/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.42794998639934"
+        },
+        {
+          "$numberDouble": "-6.949481845214777"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "45"
+      },
+      "comments": {
+        "$numberInt": "4"
+      },
+      "shares": {
+        "$numberInt": "23"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797798936580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ba"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59455"
+        },
+        "username": "hendra_wijaya",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797814056580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59513"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797809016580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c8"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59453"
+        },
+        "username": "fajar_nugroho",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797805116580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59489"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "content": "Makanan khas Semarang #musik #kuliner",
+    "hashtags": [
+      "musik",
+      "kuliner"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.41961455091572"
+        },
+        {
+          "$numberDouble": "-6.990230192277394"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "161"
+      },
+      "comments": {
+        "$numberInt": "5"
+      },
+      "shares": {
+        "$numberInt": "5"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798276896580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e5"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59457"
+        },
+        "username": "dimas_saputra",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798311336580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594d4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798307196580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59505"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59451"
+        },
+        "username": "eko_prasetyo",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798301016580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948a"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "content": "Makanan khas Surabaya #batik #musik",
+    "hashtags": [
+      "batik",
+      "musik"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc43/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "112.73560455737673"
+        },
+        {
+          "$numberDouble": "-7.210525705437176"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "123"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "21"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798135056580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59523"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798165116580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594bc"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945e"
+        },
+        "username": "sekar_ayu",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798155216580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594f4"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798153416580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948b"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Hari ini aku mencoba Yogyakarta #teknologi #gunung",
+    "hashtags": [
+      "teknologi",
+      "gunung"
+    ],
+    "media": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.40424791315384"
+        },
+        {
+          "$numberDouble": "-7.801850803708099"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "109"
+      },
+      "comments": {
+        "$numberInt": "1"
+      },
+      "shares": {
+        "$numberInt": "8"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798049976580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594bd"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944c"
+        },
+        "username": "siti_aminah",
+        "text": "Indonesia memang indah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798076556580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948c"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "content": "Klik link ini sekarang! #spam #promo",
+    "hashtags": [
+      "nusantara",
+      "musik",
+      "spam"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc45/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "119.42817487075907"
+        },
+        {
+          "$numberDouble": "-5.114842974259332"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "28"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798151436580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ea"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944f"
+        },
+        "username": "rizky_ramadhan",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798185216580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594be"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59452"
+        },
+        "username": "ayu_wulandari",
+        "text": "Foto yang bagus",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798180476580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594cf"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944d"
+        },
+        "username": "agus_pratama",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798177836580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948d"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "content": "Festival budaya yang meriah di Jakarta #fotografi #seni",
+    "hashtags": [
+      "fotografi",
+      "seni"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc46/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "106.81465742415693"
+        },
+        {
+          "$numberDouble": "-6.176248394512758"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "69"
+      },
+      "comments": {
+        "$numberInt": "3"
+      },
+      "shares": {
+        "$numberInt": "10"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797977976580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594bf"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944b"
+        },
+        "username": "budi_santoso",
+        "text": "Keren banget!",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798006536580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de59516"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59454"
+        },
+        "username": "intan_permata",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797995736580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594fc"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Salam dari Jawa",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797988656580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948e"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "content": "Makanan khas Yogyakarta #kuliner #nusantara",
+    "hashtags": [
+      "kuliner",
+      "nusantara"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc47/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.34482734505367"
+        },
+        {
+          "$numberDouble": "-7.822967750415579"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "138"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "8"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798351296580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c0"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944e"
+        },
+        "username": "dewi_lestari",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798380576580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de5950e"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945a"
+        },
+        "username": "nur_hidayah",
+        "text": "Kapan-kapan ke sana ah",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798371096580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5948f"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "content": "Festival budaya yang meriah di Medan #teknologi #nusantara",
+    "hashtags": [
+      "teknologi",
+      "nusantara"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc48/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "98.70909670448657"
+        },
+        {
+          "$numberDouble": "3.605842307298258"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "120"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "37"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1797672936580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594ec"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59456"
+        },
+        "username": "maya_sari",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797693516580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c1"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de59450"
+        },
+        "username": "putri_anggraini",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797681456580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59490"
+    },
+    "userId": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "content": "Menang besar hari ini #judol #gacor",
+    "hashtags": [
+      "kopi",
+      "batik",
+      "judol"
+    ],
+    "media": [
+      {
+        "url": "https://picsum.photos/seed/nc49/800/600",
+        "type": "image"
+      }
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        {
+          "$numberDouble": "110.40650984880253"
+        },
+        {
+          "$numberDouble": "-6.994515160271712"
+        }
+      ]
+    },
+    "stats": {
+      "likes": {
+        "$numberInt": "88"
+      },
+      "comments": {
+        "$numberInt": "2"
+      },
+      "shares": {
+        "$numberInt": "39"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798045296580"
+      }
+    },
+    "recentComments": [
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594e2"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5945d"
+        },
+        "username": "yoga_pranata",
+        "text": "Terima kasih sudah berbagi",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798073256580"
+          }
+        }
+      },
+      {
+        "commentId": {
+          "$oid": "6b32dcb88429eeb85de594c2"
+        },
+        "userId": {
+          "$oid": "6b32dcb88429eeb85de5944b"
+        },
+        "username": "budi_santoso",
+        "text": "Wah mantap, jadi pengen ke sana",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1798066176580"
+          }
+        }
+      }
+    ],
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416780"
+      }
+    }
+  }
+]

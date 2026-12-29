@@ -1,0 +1,32 @@
+﻿{
+    "name":  "backend",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "server.js",
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "start":  "node server.js",
+                    "dev":  "nodemon server.js",
+                    "db:indexes":  "node database/indexes/createIndexes.js",
+                    "db:seed":  "node database/seed/seed.js",
+                    "db:follow":  "node database/scripts/followTransaction.js",
+                    "db:bulk-delete":  "node database/scripts/bulkDeleteSpam.js",
+                    "db:benchmark":  "node database/benchmark/homeFeedBenchmark.js"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "bcryptjs":  "^3.0.3",
+                         "cors":  "^2.8.6",
+                         "dotenv":  "^18.0.10",
+                         "express":  "^5.3.0",
+                         "mongoose":  "^9.13.7"
+                     },
+    "devDependencies":  {
+                            "nodemon":  "^3.1.14"
+                        }
+}

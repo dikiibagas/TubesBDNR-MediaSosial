@@ -1,0 +1,742 @@
+[
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5944b"
+    },
+    "username": "budi_santoso",
+    "email": "budi.santoso@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Budi Santoso",
+      "bio": "Halo, saya Budi Santoso dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=1"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "3"
+      },
+      "following": {
+        "$numberInt": "5"
+      },
+      "posts": {
+        "$numberInt": "2"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795471416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416747"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5944c"
+    },
+    "username": "siti_aminah",
+    "email": "siti.aminah@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Siti Aminah",
+      "bio": "Halo, saya Siti Aminah dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=2"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "7"
+      },
+      "following": {
+        "$numberInt": "3"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792101816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5944d"
+    },
+    "username": "agus_pratama",
+    "email": "agus.pratama@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Agus Pratama",
+      "bio": "Halo, saya Agus Pratama dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=3"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "6"
+      },
+      "following": {
+        "$numberInt": "6"
+      },
+      "posts": {
+        "$numberInt": "2"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792965816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5944e"
+    },
+    "username": "dewi_lestari",
+    "email": "dewi.lestari@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Dewi Lestari",
+      "bio": "Halo, saya Dewi Lestari dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=4"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "7"
+      },
+      "following": {
+        "$numberInt": "7"
+      },
+      "posts": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790805816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5944f"
+    },
+    "username": "rizky_ramadhan",
+    "email": "rizky.ramadhan@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Rizky Ramadhan",
+      "bio": "Halo, saya Rizky Ramadhan dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=5"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "4"
+      },
+      "following": {
+        "$numberInt": "5"
+      },
+      "posts": {
+        "$numberInt": "2"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795557816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59450"
+    },
+    "username": "putri_anggraini",
+    "email": "putri.anggraini@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Putri Anggraini",
+      "bio": "Halo, saya Putri Anggraini dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=6"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "4"
+      },
+      "following": {
+        "$numberInt": "3"
+      },
+      "posts": {
+        "$numberInt": "2"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1794348216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59451"
+    },
+    "username": "eko_prasetyo",
+    "email": "eko.prasetyo@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Eko Prasetyo",
+      "bio": "Halo, saya Eko Prasetyo dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=7"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "5"
+      },
+      "following": {
+        "$numberInt": "6"
+      },
+      "posts": {
+        "$numberInt": "5"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795125816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59452"
+    },
+    "username": "ayu_wulandari",
+    "email": "ayu.wulandari@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Ayu Wulandari",
+      "bio": "Halo, saya Ayu Wulandari dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=8"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "2"
+      },
+      "following": {
+        "$numberInt": "4"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795039416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59453"
+    },
+    "username": "fajar_nugroho",
+    "email": "fajar.nugroho@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Fajar Nugroho",
+      "bio": "Halo, saya Fajar Nugroho dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=9"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "0"
+      },
+      "following": {
+        "$numberInt": "5"
+      },
+      "posts": {
+        "$numberInt": "5"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793397816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59454"
+    },
+    "username": "intan_permata",
+    "email": "intan.permata@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Intan Permata",
+      "bio": "Halo, saya Intan Permata dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=10"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "8"
+      },
+      "following": {
+        "$numberInt": "8"
+      },
+      "posts": {
+        "$numberInt": "2"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1791410616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59455"
+    },
+    "username": "hendra_wijaya",
+    "email": "hendra.wijaya@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Hendra Wijaya",
+      "bio": "Halo, saya Hendra Wijaya dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=11"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "6"
+      },
+      "following": {
+        "$numberInt": "3"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1794607416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59456"
+    },
+    "username": "maya_sari",
+    "email": "maya.sari@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Maya Sari",
+      "bio": "Halo, saya Maya Sari dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=12"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "5"
+      },
+      "following": {
+        "$numberInt": "4"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793484216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59457"
+    },
+    "username": "dimas_saputra",
+    "email": "dimas.saputra@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Dimas Saputra",
+      "bio": "Halo, saya Dimas Saputra dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=13"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "4"
+      },
+      "following": {
+        "$numberInt": "6"
+      },
+      "posts": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1790892216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59458"
+    },
+    "username": "rina_marlina",
+    "email": "rina.marlina@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Rina Marlina",
+      "bio": "Halo, saya Rina Marlina dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=14"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "8"
+      },
+      "following": {
+        "$numberInt": "4"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795644216580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de59459"
+    },
+    "username": "bagus_setiawan",
+    "email": "bagus.setiawan@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Bagus Setiawan",
+      "bio": "Halo, saya Bagus Setiawan dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=15"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "5"
+      },
+      "following": {
+        "$numberInt": "4"
+      },
+      "posts": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792793016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945a"
+    },
+    "username": "nur_hidayah",
+    "email": "nur.hidayah@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Nur Hidayah",
+      "bio": "Halo, saya Nur Hidayah dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=16"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "5"
+      },
+      "following": {
+        "$numberInt": "5"
+      },
+      "posts": {
+        "$numberInt": "7"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1791583416580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945b"
+    },
+    "username": "andi_firmansyah",
+    "email": "andi.firmansyah@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Andi Firmansyah",
+      "bio": "Halo, saya Andi Firmansyah dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=17"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "4"
+      },
+      "following": {
+        "$numberInt": "7"
+      },
+      "posts": {
+        "$numberInt": "3"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793225016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945c"
+    },
+    "username": "lia_kartika",
+    "email": "lia.kartika@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Lia Kartika",
+      "bio": "Halo, saya Lia Kartika dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=18"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "4"
+      },
+      "following": {
+        "$numberInt": "1"
+      },
+      "posts": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795125816580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945d"
+    },
+    "username": "yoga_pranata",
+    "email": "yoga.pranata@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Yoga Pranata",
+      "bio": "Halo, saya Yoga Pranata dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=19"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "7"
+      },
+      "following": {
+        "$numberInt": "8"
+      },
+      "posts": {
+        "$numberInt": "1"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792274616580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b32dcb88429eeb85de5945e"
+    },
+    "username": "sekar_ayu",
+    "email": "sekar.ayu@nusantara.id",
+    "password": "$2b$10$FHxiGRcndsxcXcTfP0w9mO6/Aqw3iDw4W7oTjrZaQC5Q/CUhFrlpq",
+    "profile": {
+      "fullName": "Sekar Ayu",
+      "bio": "Halo, saya Sekar Ayu dari Nusantara.",
+      "profilePicture": "https://i.pravatar.cc/150?img=20"
+    },
+    "stats": {
+      "followers": {
+        "$numberInt": "6"
+      },
+      "following": {
+        "$numberInt": "6"
+      },
+      "posts": {
+        "$numberInt": "0"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1791929016580"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798495416748"
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+require('dotenv').config({ quiet: true });
+const mongoose = require('mongoose');
+
+async function connect() {
+  await mongoose.connect(process.env.MONGODB_URI);
+  return mongoose.connection;
+}
+module.exports = { connect, mongoose, disconnect: () => mongoose.disconnect() };
